@@ -291,6 +291,25 @@ On this page you can find the graphs generated from the datasets that were colle
 
 
 
+## Modify datatype on a nullable column
+
+**PostgreSQL 9.3**
+
+![](https://raw.githubusercontent.com/wiki/quantumdb/nemesis/graphs/postgresql-9.3/modify-data-type-on-nullable-column.png)
+
+**PostgreSQL 9.4**
+
+![](https://raw.githubusercontent.com/wiki/quantumdb/nemesis/graphs/postgresql-9.4/modify-data-type-on-nullable-column.png)
+
+**QuantumDB on PostgreSQL 9.4**
+
+![](https://raw.githubusercontent.com/wiki/quantumdb/nemesis/graphs/quantumdb-postgresql-9.4/modify-data-type-on-nullable-column.png)
+
+
+
+
+
+
 ## Modify datatype on a non-nullable column
 
 **PostgreSQL 9.3**
@@ -306,23 +325,6 @@ On this page you can find the graphs generated from the datasets that were colle
 ![](https://raw.githubusercontent.com/wiki/quantumdb/nemesis/graphs/quantumdb-postgresql-9.4/modify-data-type-on-non-nullable-column.png)
 
 
-
-
-
-
-## Modify datatype on a nullable column
-
-**PostgreSQL 9.3**
-
-![](https://raw.githubusercontent.com/wiki/quantumdb/nemesis/graphs/postgresql-9.3/modify-data-type-on-nullable-column.png)
-
-**PostgreSQL 9.4**
-
-![](https://raw.githubusercontent.com/wiki/quantumdb/nemesis/graphs/postgresql-9.4/modify-data-type-on-nullable-column.png)
-
-**QuantumDB on PostgreSQL 9.4**
-
-![](https://raw.githubusercontent.com/wiki/quantumdb/nemesis/graphs/quantumdb-postgresql-9.4/modify-data-type-on-nullable-column.png)
 
 
 
