@@ -310,7 +310,7 @@ On this page you can find the graphs generated from the datasets that were colle
 
 
 
-## Modify datatype on a non-nullable column
+## Modify datatype on a nullable column
 
 **PostgreSQL 9.3**
 
